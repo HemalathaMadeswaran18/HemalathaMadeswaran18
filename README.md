@@ -6,9 +6,6 @@
 # Hemalatha Madeswaran
 
 - Software engineer at Appian Corporation, building LLM systems, AI agents, and cloud-native platform tooling for production use
-- Made [bubblegum-fizz](https://github.com/HemalathaMadeswaran18/bubblegum-fizz), a sweet pink Claude Code theme with iridescent bubbles
-- Built internal tools for Observal Inc., including an [offer letter generator](https://github.com/HemalathaMadeswaran18/observal-offer-letter) and an [internship certificate generator](https://github.com/HemalathaMadeswaran18/observal-certificate-generator) with PDF export, email delivery, and audit logging
-- Built a [password generator API](https://github.com/HemalathaMadeswaran18/PasswordGeneratorAPI) in Java with an [Android client](https://github.com/HemalathaMadeswaran18/PasswordGeneratorApp-Android) in Kotlin
 - Find me on [LinkedIn](https://www.linkedin.com/in/hemalatha-madeswaran-0b474b1b3/)
 
 ## Works with
